@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  width: 600px;
+  margin: 40px auto;
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+h2 {
+  text-align: center;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.note {
+  background: white;
+  padding: 10px;
+  border-radius: 5px;
+}
